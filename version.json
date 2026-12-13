@@ -1,7 +1,7 @@
 {
-  "versionCode": 6004,
-  "versionName": "0.0.4",
-  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.4/BailingMusic-0.0.4.apk",
-  "notes": "0.0.4：修下载任务重复累积——每次只保留一个任务，进关于页自动清理多余任务与重复安装包，已有下载时再点只提示，镜像选最快，5 分钟无进展自动停。",
+  "versionCode": 6005,
+  "versionName": "0.0.5",
+  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.5/BailingMusic-0.0.5.apk",
+  "notes": "0.0.5：去掉启动页纯黄背景，改为与主界面一致的浅色（#F5F4F1），居中 logo 不变。",
   "publishedAt": "2026-12-13"
 }
