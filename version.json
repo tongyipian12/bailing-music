@@ -1,7 +1,7 @@
 {
-  "versionCode": 5775,
-  "versionName": "0.00.01",
-  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.00.01/BailingMusic-0.00.01.apk",
-  "notes": "听歌识曲修复（麦克风权限+真录音）、悬浮识别球、搜索页跟随主程序主题、移除搜索页更新/日志区块、顶部版本号移除。",
+  "versionCode": 6001,
+  "versionName": "0.0.1",
+  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.1/BailingMusic-0.0.1.apk",
+  "notes": "0.0.1 首发：听歌识曲（真录音+权限）、悬浮识别球、关于页站内后台下载（镜像加速，通知栏看进度）、搜索页跟随主题、去版本号。",
   "publishedAt": "2026-12-13"
 }
