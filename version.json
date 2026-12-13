@@ -1,7 +1,7 @@
 {
-  "versionCode": 6005,
-  "versionName": "0.0.5",
-  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.5/BailingMusic-0.0.5.apk",
-  "notes": "0.0.5：去掉启动页纯黄背景，改为与主界面一致的浅色（#F5F4F1），居中 logo 不变。",
+  "versionCode": 6006,
+  "versionName": "0.0.6",
+  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.6/BailingMusic-0.0.6.apk",
+  "notes": "0.0.6：去掉启动时的黄底——系统启动画面（adaptive-icon 底色）与 App 内启动页背景都改成 #F5F4F1。",
   "publishedAt": "2026-12-13"
 }
