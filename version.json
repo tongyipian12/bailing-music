@@ -1,7 +1,7 @@
 {
-  "versionCode": 6002,
-  "versionName": "0.0.2",
-  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.2/BailingMusic-0.0.2.apk",
-  "notes": "0.0.2：关于页「检查更新」下方新增下载路径一行（点击定位下载目录、长按复制路径）；检查更新只下最新版，下载前清理旧安装包。",
+  "versionCode": 6003,
+  "versionName": "0.0.3",
+  "url": "https://github.com/tongyipian12/bailing-music/releases/download/v0.0.3/BailingMusic-0.0.3.apk",
+  "notes": "0.0.3：「下载路径」改为打开系统下载列表（不再跳云空间），回退链为 文档下载根目录 → 外部存储 Download → 弹框显示路径+复制。",
   "publishedAt": "2026-12-13"
 }
